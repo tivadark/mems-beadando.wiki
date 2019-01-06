@@ -6,3 +6,7 @@ _Update:_
 A rendszer megadott időközönként egy MySQL adatbázisba rögzíti a szenzor által mért adatot(adatokat), és ezt egy weboldalon megjeleníti grafikonnal mellékelve, illetve ezen a weboldalon elérhető a raspberry-hez csatlakoztatott kamera által közvetített valós idejű felvétel.
 
 Magán a raspberry eszközön fut a MySQL szerver, az apache webszerver, ssh, vnc is.
+
+
+
+while.py --- home\pi\mems
