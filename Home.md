@@ -9,4 +9,4 @@ Magán a raspberry eszközön fut a MySQL szerver, az apache webszerver, ssh, vn
 
 
 
-while.py --- home\pi\mems
+while.py --- home\pi\program python while.py
