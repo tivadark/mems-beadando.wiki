@@ -1,9 +1,9 @@
 **Raspberry alapú időjárás állomás és élőkép közvetítő rendszer.**
 
 A rendszer egy sense HAT bővítő panelből és kamerából áll. Rögzíti az aktuális értékeket (légnyomás,hőmérséklet,páratartalom) és ezeket egy MySQL adatbázisba rögzíti a szenzor által mért adatot(adatokat), és ezt egy weboldalon megjeleníti grafikonnal mellékelve.
-Illetve ezen a weboldalon elérhető a raspberry-hez csatlakoztatott kamera által közvetített valós idejű felvétel is megtekintheto.
+Illetve ezen a weboldalon elérhető a raspberry-hez csatlakoztatott kamera által közvetített valós idejű felvétel is megtekinthető.
 
-A rendszer megadott időközönként a LED panelon megjeleniti az aktualisan mert légnyomás,hőmérséklet,páratartalom -ertekeket.
+A rendszer megadott időközönként a LED panelon megjeleníti az aktuálisan mért légnyomás,hőmérséklet,páratartalom -értekeket.
 
 
 Az eszközön fut a MySQL szerver, az apache webszerver. (+ssh, samba, vnc).
@@ -14,25 +14,25 @@ Az eszközön fut a MySQL szerver, az apache webszerver. (+ssh, samba, vnc).
 
 **led.py**: hely: \root\program\uj\led.py
 
-Megjeleniti percenkent az aktualis ertekeket a led matrixon.
-crontab -e paranccsal tudjuk modositani a megjelenes gyakorisagat.
+Megjeleníti percenként az aktuális értekeket a LED mátrixon.
+`crontab -e` paranccsal tudjuk módosítani a megjelenés gyakoríságát.
 
 **sensor.py**: hely: \root\program\uj\sensor.py
 
-Kapcsolodik a MySQL adatbazishoz, majd kiolvassa az aktulais ertekeket amiket egy valtozoban tarol, es ezeket beszurja
-az adatbazisba uj rekordkent. 
-crontab -e paranccsal tudjuk modositani szinten az ertekek rogzitesenek gyakorisagat.
+Kapcsolodik a MySQL adatbázishoz, majd kiolvassa az aktuális értekeket amiket egy változoban tarol, és ezeket beszúrja
+az adatbázisba új rekordként. 
+`__crontab -e__` paranccsal tudjuk módositani szinten az értekek rögzitesenek gyakoríságát.
 
 **index.php** hely: hely:\var\www\html\index.php
-PHP(7) resz kapcsolodik a MySQL adatbazishoz, amibol az adatokat kiolvasva felolt egy 2 dimenzios tombot. A HTML resz magaert az adatok megjeleniteseert, a grafikonert felel. $dateTemp[] tombbol kiolvasott adatokat (homersekletet) jeleniti meg.
+PHP(7) rész kapcsolódik a MySQL adatbázishoz, amiből az adatokat kiolvasva feltölt egy 2 dimenziós tömböt. A HTML rész magáért az adatok megjelenítéséért, a grafikonért felel. _$dateTemp[]_ tömbböl kiolvasott adatokat (hőmérsékletet) jeleníti meg.
 
 
 **motion.conf** hely: \etc\motion\motion.conf
-(Motion) Kamera kep kozvetitessel kapcsolatos konfiguracios beallitasok talalhatoak meg itt.
-peldaul: 
-stream_port 8082 - ezen a porton lesz elerheto a http szerver altal kozvetitett kep
-framerate 100 - masodpercenkent rogzitett kepkockak szama
-rotate 180 - kamera kep fogban megadott elforgatasa
+(Motion) Kamera kép közvetítésével kapcsolatos konfigurációs beállítások találhatóak meg itt.
+például: 
+_stream_port 8082_ - ezen a porton lesz elérhető a http szerver által közvetített kép
+_framerate 100_ - másodpercenként rögzített képkockák száma
+_rotate 180_ - kamera kép fogban megadott elforgatása
 
 
 ![ScreenShot](https://github.com/tivadark/mems-beadando/blob/master/kepek/grafikon.PNG)
