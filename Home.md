@@ -7,3 +7,8 @@ A rendszer megadott időközönként egy MySQL adatbázisba rögzíti a szenzor 
 
 Az eszközön fut a MySQL szerver, az apache webszerver, ssh, vnc is.
 
+![ScreenShot](https://github.com/tivadark/mems-beadando/blob/master/kepek/kesz.png)
+
+![ScreenShot](https://github.com/tivadark/mems-beadando/blob/master/kepek/grafikon.PNG)
+![ScreenShot](https://github.com/tivadark/mems-beadando/blob/master/kepek/kepkamera.png)
+![ScreenShot](https://github.com/tivadark/mems-beadando/blob/master/kepek/phpmyadm.png)
