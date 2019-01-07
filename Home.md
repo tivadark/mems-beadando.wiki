@@ -10,12 +10,14 @@ Az eszközön fut a MySQL szerver, az apache webszerver. (+ssh, samba, vnc).
 
 ![ScreenShot](https://github.com/tivadark/mems-beadando/blob/master/kepek/kesz.png)
 
-led.py: hely: \root\program\uj\led.py
+
+
+**led.py**: hely: \root\program\uj\led.py
 
 Megjeleniti percenkent az aktualis ertekeket a led matrixon.
 crontab -e paranccsal tudjuk modositani a megjelenes gyakorisagat.
 
-sensor.py: hely: \root\program\uj\sensor.py
+**sensor.py**: hely: \root\program\uj\sensor.py
 
 Kapcsolodik a MySQL adatbazishoz es rogziti az aktualis ertekeket. 
 crontab -e paranccsal tudjuk modositani szinten az ertekek rogzitesenek gyakorisagat.
