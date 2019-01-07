@@ -19,8 +19,20 @@ crontab -e paranccsal tudjuk modositani a megjelenes gyakorisagat.
 
 **sensor.py**: hely: \root\program\uj\sensor.py
 
-Kapcsolodik a MySQL adatbazishoz es rogziti az aktualis ertekeket. 
+Kapcsolodik a MySQL adatbazishoz, majd kiolvassa az aktulais ertekeket amiket egy valtozoban tarol, es ezeket beszurja
+az adatbazisba uj rekordkent. 
 crontab -e paranccsal tudjuk modositani szinten az ertekek rogzitesenek gyakorisagat.
+
+**index.php** hely: hely:\var\www\html\index.php
+PHP(7) resz kapcsolodik a MySQL adatbazishoz, amibol az adatokat kiolvasva felolt egy 2 dimenzios tombot. A HTML resz magaert az adatok megjeleniteseert, a grafikonert felel. $dateTemp[] tombbol kiolvasott adatokat (homersekletet) jeleniti meg.
+
+
+**motion.conf** hely: \etc\motion\motion.conf
+(Motion) Kamera kep kozvetitessel kapcsolatos konfiguracios beallitasok talalhatoak meg itt.
+peldaul: 
+stream_port 8082 - ezen a porton lesz elerheto a http szerver altal kozvetitett kep
+framerate 100 - masodpercenkent rogzitett kepkockak szama
+rotate 180 - kamera kep fogban megadott elforgatasa
 
 
 ![ScreenShot](https://github.com/tivadark/mems-beadando/blob/master/kepek/grafikon.PNG)
