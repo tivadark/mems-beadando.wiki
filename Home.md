@@ -6,7 +6,7 @@ Illetve ezen a weboldalon elérhető a raspberry-hez csatlakoztatott kamera ált
 A rendszer megadott időközönként a LED panelon megjeleniti az aktualisan mert légnyomás,hőmérséklet,páratartalom -ertekeket.
 
 
-Az eszközön fut a MySQL szerver, az apache webszerver, ssh, samba, vnc is.
+Az eszközön fut a MySQL szerver, az apache webszerver. (+ssh, samba, vnc).
 
 ![ScreenShot](https://github.com/tivadark/mems-beadando/blob/master/kepek/kesz.png)
 
