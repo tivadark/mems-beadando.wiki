@@ -11,4 +11,4 @@ Magán a raspberry eszközön fut a MySQL szerver, az apache webszerver, ssh, vn
 
 while.py --- home\pi\program python while.py
 
-![]([https://github.com/tivadark/mems-beadando/phpmyadmin_kivagott.png)
+![diagramm](https://imgur.com/a/1qc8TFo)
