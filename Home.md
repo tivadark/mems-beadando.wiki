@@ -21,13 +21,15 @@ Megjeleníti percenként az aktuális értekeket a LED mátrixon.
 
 Kapcsolodik a MySQL adatbázishoz, majd kiolvassa az aktuális értekeket amiket egy változoban tarol, és ezeket beszúrja
 az adatbázisba új rekordként. 
-`__crontab -e__` paranccsal tudjuk módositani szinten az értekek rögzitesenek gyakoríságát.
+`crontab -e` paranccsal tudjuk módositani szinten az értekek rögzitesenek gyakoríságát.
 
 **index.php** hely: hely:\var\www\html\index.php
+
 PHP(7) rész kapcsolódik a MySQL adatbázishoz, amiből az adatokat kiolvasva feltölt egy 2 dimenziós tömböt. A HTML rész magáért az adatok megjelenítéséért, a grafikonért felel. _$dateTemp[]_ tömbböl kiolvasott adatokat (hőmérsékletet) jeleníti meg.
 
 
 **motion.conf** hely: \etc\motion\motion.conf
+
 (Motion) Kamera kép közvetítésével kapcsolatos konfigurációs beállítások találhatóak meg itt.
 például: 
 _stream_port 8082_ - ezen a porton lesz elérhető a http szerver által közvetített kép
@@ -37,4 +39,7 @@ _rotate 180_ - kamera kép fogban megadott elforgatása
 
 ![ScreenShot](https://github.com/tivadark/mems-beadando/blob/master/kepek/grafikon.PNG)
 ![ScreenShot](https://github.com/tivadark/mems-beadando/blob/master/kepek/kepkamera.png)
+
+MySQL menedzselésére használható a phpMyAdmin:
+
 ![ScreenShot](https://github.com/tivadark/mems-beadando/blob/master/kepek/phpmyadm.png)
